@@ -1,16 +1,14 @@
 # minecraft-riverpack
 
-Minecraft version: 26.3
-Platform: Fabric
-Fabric version: 0.20.1
+Minecraft version: 26.3  
+Platform: Fabric  
+Fabric version: 0.20.1  
 
-Foundation:
-Modpack: Fabulously Optimized
-Version: 15.0.0
+Foundation:  
+Modpack: Fabulously Optimized  
+Version: 15.0.0  
 
-todo: add ModernFix?
-
-Fabulously Optimized mods:
+Fabulously Optimized Mods:
 1. [EMF] Entity Model Features
 2. [ETF] Entity Texture Features
 3. Animatica Refabricated
@@ -66,5 +64,86 @@ Fabulously Optimized Resource Packs:
 3. Translations for Sodium
 
 
+RiverPack Mods:
+1. 3D Skin Layers
+2. Accurate Block Placement Reborn
+3. Ambient Environment
+4. AmbientSounds
+5. AppleSkin
+6. AsyncParticles
+7. Atmosfera
+8. BadOptimizations
+9. BaguetteLib
+10. Balm
+11. Better Clouds
+12. Better F1 Reborn
+13. Better Statistics Screen
+14. BetterF3
+15. Bobby
+16. Cave Dust Rethinking
+17. Chat Heads
+18. Client Sort
+19. Client Tweaks
+20. Collective
+21. Concurrent Chunk Management Engine
+22. Controlling
+23. Cool Rain
+24. CreativeCore
+25. Cursors Extended
+26. Delete Worlds To Trash
+27. Distant Horizons
+28. DISABLED: Distant Horizons SeedGen (crashes on world exit)
+29. Elytra Contrails Mod
+30. Elytra Pitch
+31. Euphoria Patches
+32. Fast IP Ping
+33. Fast Noise
+34. Freecam
+35. Fzzy Config
+36. Gnetum
+37. Jacaranda
+38. LibJF
+39. Lighty
+40. Lithostitched
+41. MaLiLib
+42. MiniHUD
+43. Mouse Tweaks
+44. Mouse Wheelie
+45. MRU
+46. No Chat Reports
+47. OrthoCamera
+48. Packed Packs
+49. Particle Core
+50. Particle Rain
+51. Pick Up Notifier
+52. Picture Mode
+53. DISABLED: Presence Footsteps
+54. Puzzles Lib
+55. RailOptimization
+56. Respackopts
+57. ScalableLux
+58. Screenshot Compression
+59. Screenshot Gallery
+60. Searchables
+61. Smooth Loading Screen
+62. Sound Physics Remastered
+63. Sounds
+64. Status Effect Bars
+65. TCDCommons API
+66. Tectonic
+67. Terralith
+68. Wakes Reforged
+69. World Play Time Reborn
+70. Xaero's Minimap
+71. Xaero's World Map
+72. XaeroPlus
+73. ZConfig
+
+RiverPack Resource Packs:
+1. Betta Click Sound
+2. Enchant Icons
+3. Even Better Enchants
+4. Roman Numerals for Enchant Icons
+5. Small Shield & Totem
 
 
