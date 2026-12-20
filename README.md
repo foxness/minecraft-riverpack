@@ -1,7 +1,5 @@
 # RiverPack modlist
 
----
-
 Minecraft version: 26.3  
 Platform: Fabric  
 Fabric version: 0.20.1  
@@ -60,6 +58,7 @@ Fabulously Optimized Mods:
 1. Text Placeholder API
 1. YetAnotherConfigLib
 1. Zoomify
+1. Entity Stack Rendering
 
 Fabulously Optimized Resource Packs:
 1. Chat Reporting Helper
@@ -155,6 +154,14 @@ RiverPack Resource Packs:
 RiverPack Shaders:
 1. Complementary Shaders - Reimagined (Euphoria Patches)
 1. Super Duper Vanilla
+
+## Other mods to consider:
+1. Clumps
+1. Axiom
+1. Litematica
+1. Cinematic Respawn
+1. Enchantment Effects
+
 
 
 
