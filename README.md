@@ -58,7 +58,6 @@ Fabulously Optimized Mods:
 1. Text Placeholder API
 1. YetAnotherConfigLib
 1. Zoomify
-1. Entity Stack Rendering
 
 Fabulously Optimized Resource Packs:
 1. Chat Reporting Helper
@@ -128,6 +127,7 @@ RiverPack Mods:
 1. Xaero's Minimap
 1. Xaero's World Map
 1. XaeroPlus
+1. Entity Stack Rendering
 
 Mod dependencies:
 1. Collective
