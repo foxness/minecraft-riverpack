@@ -128,6 +128,7 @@ RiverPack Mods:
 1. Xaero's World Map
 1. XaeroPlus
 1. Entity Stack Rendering
+1. Inline Tooltips
 
 Mod dependencies:
 1. Collective
