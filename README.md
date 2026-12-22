@@ -129,6 +129,11 @@ RiverPack Mods:
 1. XaeroPlus
 1. Entity Stack Rendering
 1. Inline Tooltips
+1. Particular Reforged
+1. Just Enough Items
+1. Noteable
+1. Notes
+1. Food Effect Tooltips
 
 Mod dependencies:
 1. Collective
@@ -144,6 +149,9 @@ Mod dependencies:
 1. LibJF
 1. Fzzy Config
 1. ZConfig
+1. OneConfig
+1. PolyCompose
+1. MezzConfig
 
 RiverPack Resource Packs:
 1. Betta Click Sound
@@ -151,10 +159,15 @@ RiverPack Resource Packs:
 1. Even Better Enchants
 1. Roman Numerals for Enchant Icons
 1. Small Shield & Totem
+1. Motschen's Better Leaves
+1. Simple Grass Flowers
+1. Os' Colorful Grasses
+1. (Bee's) Fancy Crops
 
 RiverPack Shaders:
 1. Complementary Shaders - Reimagined (Euphoria Patches)
 1. Super Duper Vanilla
+1. Photon Shaders
 
 ## Other mods to consider:
 1. Clumps
@@ -162,6 +175,8 @@ RiverPack Shaders:
 1. Litematica
 1. Cinematic Respawn
 1. Enchantment Effects
+1. Vanilla Notebook
+
 
 
 
