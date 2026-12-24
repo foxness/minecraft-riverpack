@@ -131,9 +131,10 @@ RiverPack Mods:
 1. Inline Tooltips
 1. Particular Reforged
 1. Just Enough Items
-1. Noteable
 1. Notes
 1. Food Effect Tooltips
+1. Raise Sound Limit Simplified
+1. Sound Controller
 
 Mod dependencies:
 1. Collective
@@ -159,10 +160,14 @@ RiverPack Resource Packs:
 1. Even Better Enchants
 1. Roman Numerals for Enchant Icons
 1. Small Shield & Totem
-1. Motschen's Better Leaves
+<!-- 1. Motschen's Better Leaves -->
 1. Simple Grass Flowers
 1. Os' Colorful Grasses
 1. (Bee's) Fancy Crops
+1. Visual: Armor Trims
+1. Icons
+1. Icons Removed Ads
+1. Icons Compats
 
 RiverPack Shaders:
 1. Complementary Shaders - Reimagined (Euphoria Patches)
